@@ -75,10 +75,10 @@ A modern, full-stack issue tracking application built with React, Fastify, and S
    # Edit .env with your settings
 
    # Run database migrations
-   npm run migrate
+   npm run db:migrate
 
    # Seed with sample data (optional)
-   npm run seed
+   npm run db:seed
    ```
 
 3. **Set up the frontend**
